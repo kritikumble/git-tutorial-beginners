@@ -1,5 +1,5 @@
 # best repo
-the best ways are:
+The best ways are:
 - eat
 - sleep
 - repeat
